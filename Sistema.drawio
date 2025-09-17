@@ -1,0 +1,48 @@
+<mxfile host="app.diagrams.net" modified="2025-09-17T21:18:06.000Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36" etag="r0QWv1wXzYlE3i4jK5pD" version="24.4.15" type="device">
+  <diagram id="D2uB-2D5g_c7aB4c8k-p" name="Page-1">
+    <mxGraphModel dx="1434" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="**Pessoa**&lt;br&gt;&lt;br&gt;+ nome: String&lt;br&gt;+ cpf: String&lt;br&gt;+ dataNascimento: Date&lt;br&gt;&lt;br&gt;+ obterIdade(): int&lt;br&gt;+ cadastrar(): void" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="250" y="50" width="150" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="**Funcionario**&lt;br&gt;&lt;br&gt;+ matricula: String&lt;br&gt;+ cargo: String&lt;br&gt;+ salario: double&lt;br&gt;&lt;br&gt;+ registrarPonto(): void" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="150" y="250" width="150" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="**Paciente**&lt;br&gt;&lt;br&gt;+ tipoConvenio: String&lt;br&gt;+ historicoMedico: String&lt;br&gt;&lt;br&gt;+ solicitarConsulta(): void" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="350" y="250" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="**Fisioterapeuta**&lt;br&gt;&lt;br&gt;+ crefito: String&lt;br&gt;+ especializacao: String&lt;br&gt;&lt;br&gt;+ agendarConsulta(): void&lt;br&gt;+ registrarEvolucao(): void" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="150" y="450" width="150" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="**Prontuario**&lt;br&gt;&lt;br&gt;+ id: int&lt;br&gt;+ dataAbertura: Date&lt;br&gt;+ diagnosticoInicial: String&lt;br&gt;+ evolucaoTratamento: String&lt;br&gt;&lt;br&gt;+ adicionarEvolucao(): void" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#cce5ff;strokeColor=#4091e6;" parent="1" vertex="1">
+          <mxGeometry x="350" y="450" width="150" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="**Consulta**&lt;br&gt;&lt;br&gt;+ id: int&lt;br&gt;+ data: Date&lt;br&gt;+ valor: double&lt;br&gt;&lt;br&gt;+ emitirRecibo(): void" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="400" y="650" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="**HorarioAgenda**&lt;br&gt;&lt;br&gt;+ id: int&lt;br&gt;+ data: Date&lt;br&gt;+ horaInicio: Time&lt;br&gt;+ horaFim: Time&lt;br&gt;+ status: String&lt;br&gt;&lt;br&gt;+ reservar(): void&lt;br&gt;+ cancelar(): void" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="150" y="650" width="150" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="endArrow=block;endFill=0;endSize=16;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="3" target="2" edge="1">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <mxPoint x="225" y="250" as="sourcePoint" />
+            <mxPoint x="320" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="" style="endArrow=block;endFill=0;endSize=16;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="4" target="2" edge="1">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <mxPoint x="425" y="250" as="sourcePoint" />
+            <mxPoint x="320" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" value="**&lt;font color=&quot;#ff0000&quot;&gt;Herança&lt;/font&gt;**&lt;br&gt;&lt;i&gt;Funcionario e Paciente herdam de Pessoa&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="275" y="180" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="490" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="490" y="460" as="geometry" />
+        </mxCell>
